@@ -43,6 +43,8 @@ You must have some balance in your wallet to do this step. Now in this step we w
 | 
 ![Screenshot 2023-06-08 at 12 35 15 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/7bc259e2-4705-450f-90de-afd75f2abcd6)
 |
+![Screenshot 2023-06-08 at 12 43 10 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/6d0c2b6f-11b9-4212-bace-62024712c985)
+ |
 
 
 
