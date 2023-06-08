@@ -22,6 +22,10 @@ Make sure to type in this format
 $request [your-hid-wallet-address] jagrat
 ```
 
+Example faucet request: 
+<img width="1109" alt="image" src="https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/81ee7600-6b25-4e2f-b217-347c94b7693f">
+
+
 ### Check your balance
 
 | ![Screenshot 2023-06-08 at 12 26 07 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/d909e1a9-0501-49db-afdc-04294ca128a8) | 
