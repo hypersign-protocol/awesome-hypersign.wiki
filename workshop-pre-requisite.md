@@ -46,7 +46,7 @@ You must have some balance in your wallet to do this step. Now in this step we w
 ![Screenshot 2023-06-08 at 12 43 10 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/6d0c2b6f-11b9-4212-bace-62024712c985)
  |
 
-> **That's, you are ready for the workshop now! See you at the venue :)**
+> **That's it, you are ready for the workshop now! See you at the venue :)**
 
 
 
