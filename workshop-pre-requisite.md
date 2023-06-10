@@ -21,13 +21,6 @@ Make sure to type in this format
 ```bash
 $request [your-hid-wallet-address] jagrat
 ```
-Ex:
-
-```bash
-$request hid1kcqfqpfsnp69584sh9064977nsxtejn4mvqcn2 jagrat
-```
-
-
 
 Example faucet request: 
 <img width="1109" alt="image" src="https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/81ee7600-6b25-4e2f-b217-347c94b7693f">
