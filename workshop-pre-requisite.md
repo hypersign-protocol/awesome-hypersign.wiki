@@ -2,14 +2,14 @@
 
 ## Setting up Hypersign ID web wallet
 
-### Registration
+### STEP 1: Registration
 
 - Go to https://wallet-jagrat.hypersign.id app
 - Login with your google account
 - Setup your password (we do not store this password, make sure you remember this, if you loose, you can not recover it from us since we dont store)
 
 
-### Getting some funds from faucet 
+### STEP 2: Getting some funds from faucet 
 
 - Copy your HID wallet address
 
@@ -29,7 +29,7 @@ Example faucet request:
 Note: If you do not have Discord account, please create one and join our Hypersign server, else contact admin in the workshop. We will use discord server for any further communication related to hackathon.
 
 
-### Check your balance
+#### Check your balance
 
 | ![Screenshot 2023-06-08 at 12 26 07 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/d909e1a9-0501-49db-afdc-04294ca128a8) | 
 ![Screenshot 2023-06-08 at 12 38 08 PM](https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/f7dfbf01-78a4-4f25-a255-1b6a16c5dd1f)
@@ -37,7 +37,7 @@ Note: If you do not have Discord account, please create one and join our Hypersi
 
 If the previous step was successful, check your balance, it must be greater than 0uhid. 
 
-### Making DID public
+### STEP 3: Making DID public
 
 You must have some balance in your wallet to do this step. Now in this step we will make our DID public (meaning we will register this DID on the blockchain) 
 
