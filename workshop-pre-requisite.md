@@ -26,7 +26,7 @@ Example faucet request:
 <img width="1109" alt="image" src="https://github.com/hypersign-protocol/awesome-hypersign/assets/15328561/81ee7600-6b25-4e2f-b217-347c94b7693f">
 
 
-Note: If you do not have Discord account, please create one and join our Hypersign server, else join our [telegram channel - hack:DiD](https://t.me/+8IzHRrt3RGUxOWU1) contact admin in the workshop. We will use discord server for any further communication related to hackathon.
+Note: If you do not have Discord account, please create one and join our Hypersign server, else join our [telegram channel - hack:DiD](https://t.me/hackdid) contact admin in the workshop. We will use discord server for any further communication related to hackathon.
 
 
 #### Check your balance
